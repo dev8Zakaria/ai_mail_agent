@@ -1,0 +1,10 @@
+[
+{"cne":"E130000001","nom":"Sara Alami","filiere":"Génie informatique","niveau":"3e année","statut":"inscrit","valide":0},
+{"cne":"E130000002","nom":"Youssef Bennani","filiere":"Mathématiques appliquées","niveau":"2e année","statut":"inscrit","valide":1},
+{"cne":"E130000003","nom":"Inès Laurent","filiere":"Data science","niveau":"Master 1","statut":"inscrit","valide":1},
+{"cne":"E130000004","nom":"Karim Tazi","filiere":"Réseaux et télécoms","niveau":"3e année","statut":"inscrit","valide":0},
+{"cne":"E130000005","nom":"Camille Moreau","filiere":"Génie logiciel","niveau":"1re année","statut":"inscrit","valide":0},
+{"cne":"E130000006","nom":"Omar Idrissi","filiere":"Physique","niveau":"3e année","statut":"suspendu","valide":0},
+{"cne":"E130000007","nom":"Lina Berrada","filiere":"Génie informatique","niveau":"2e année","statut":"inscrit","valide":1},
+{"cne":"E130000008","nom":"Thomas Girard","filiere":"Chimie","niveau":"Master 2","statut":"inscrit","valide":1}
+]

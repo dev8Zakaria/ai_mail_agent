@@ -1,0 +1,1802 @@
+[
+ {
+  "id": 1,
+  "texte": "J'ai besoin d'une attestation de scolarité pour mon dossier de visa.\nLa date concernée est le 10 décembre 2026.\nCordialement,\nYoussef Bennani",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Youssef Bennani",
+   "cne": null,
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 2,
+  "texte": "Je m'appelle Mehdi Ouazzani (CNE : E139149732).\nPourriez-vous me préparer un certificat de scolarité pour la banque ?\nJ'en ai besoin avant le 10 décembre 2026.\nMerci d'avance.",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Mehdi Ouazzani",
+   "cne": "E139149732",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 3,
+  "texte": "Salut,\nJe souhaite obtenir un document prouvant que je suis étudiant chez vous cette année.\nRespectueusement,\nHugo Petit",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Hugo Petit",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 4,
+  "texte": "Madame, Monsieur,\nMerci de me délivrer une attestation d'inscription pour l'année en cours.\nCordialement,\nKarim Tazi",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Karim Tazi",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 5,
+  "texte": "Bonjour Madame, Monsieur,\nJe suis Mehdi Ouazzani, CNE E137090293.\nMon propriétaire me demande un justificatif de statut étudiant, pouvez-vous l'établir ?\nJ'en ai besoin avant le 05/01/2027.\nCordialement,",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Mehdi Ouazzani",
+   "cne": "E137090293",
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 6,
+  "texte": "Madame, Monsieur,\nComment recevoir mon certificat de scolarité en version PDF ?\nCordialement,",
+  "intent": "attestation",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 7,
+  "texte": "Je m'appelle Thomas Girard (CNE : E138996414).\nL'employeur de mon père réclame une preuve de scolarité pour la mutuelle.\nLa date concernée est le 05/01/2027.\nRespectueusement,",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Thomas Girard",
+   "cne": "E138996414",
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 8,
+  "texte": "Bonsoir,\nJe voudrais une attestation de réussite pour ma licence.\nMerci de répondre avant le 10 décembre 2026.\nCordialement,\nHugo Petit",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Hugo Petit",
+   "cne": null,
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 9,
+  "texte": "Bonjour Madame, Monsieur,\nMon nom est Youssef Bennani et mon code est E136377459.\nSerait-il possible d'avoir une attestation en français pour l'ambassade ?\nMerci d'avance.",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Youssef Bennani",
+   "cne": "E136377459",
+   "date": null
+  }
+ },
+ {
+  "id": 10,
+  "texte": "Bonsoir,\nIl me faut un papier officiel indiquant ma filière et mon niveau.\nCordialement,\nOmar Idrissi",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Omar Idrissi",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 11,
+  "texte": "Salut,\nJe dois fournir un certificat de scolarité pour ma demande de bourse.\nMerci de répondre avant le 05/01/2027.\nBien à vous,\nSalma Chraibi",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Salma Chraibi",
+   "cne": null,
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 12,
+  "texte": "Je m'appelle Mehdi Ouazzani (CNE : E139344066).\nPouvez-vous m'envoyer l'attestation par mail, je suis en stage à Tanger.\nCordialement,",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Mehdi Ouazzani",
+   "cne": "E139344066",
+   "date": null
+  }
+ },
+ {
+  "id": 13,
+  "texte": "Bonjour Madame, Monsieur,\nJe suis Sara Alami, CNE E135292423.\nJe sollicite la délivrance d'une attestation de poursuite d'études.\nLa date concernée est le 15 janvier 2027.\nBien à vous,",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Sara Alami",
+   "cne": "E135292423",
+   "date": "2027-01-15"
+  }
+ },
+ {
+  "id": 14,
+  "texte": "Bonjour Madame, Monsieur,\nMon nom est Salma Chraibi et mon code est E138375710.\nPour mon abonnement de train, j'ai besoin d'un justificatif étudiant signé.\nBien à vous,",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Salma Chraibi",
+   "cne": "E138375710",
+   "date": null
+  }
+ },
+ {
+  "id": 15,
+  "texte": "Bonjour Madame, Monsieur,\nbjr je veux une attestation svp c pour le consulat\nMerci.\nKarim Tazi",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Karim Tazi",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 16,
+  "texte": "Salut,\nJe suis Lina Berrada, CNE E136073292.\nLe CROUS exige un certificat de scolarité, merci de me le transmettre.\nCordialement,",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Lina Berrada",
+   "cne": "E136073292",
+   "date": null
+  }
+ },
+ {
+  "id": 17,
+  "texte": "Bonjour,\nJe n'ai pas encore reçu de certificat de scolarité cette année, j'en voudrais un.\nMerci.\nYoussef Bennani",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Youssef Bennani",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 18,
+  "texte": "Salut,\nJe m'appelle Youssef Bennani (CNE : E136455324).\nJe souhaite deux exemplaires de mon attestation de scolarité.\nRespectueusement,",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Youssef Bennani",
+   "cne": "E136455324",
+   "date": null
+  }
+ },
+ {
+  "id": 19,
+  "texte": "Bonjour,\nUne entreprise veut vérifier que je suis bien étudiante, pouvez-vous rédiger une attestation ?\nBien à vous,\nSalma Chraibi",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Salma Chraibi",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 20,
+  "texte": "Je suis Omar Idrissi, CNE E131871534.\nJe prépare un dossier de master à l'étranger et il manque mon attestation de réussite.\nBien à vous,",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Omar Idrissi",
+   "cne": "E131871534",
+   "date": null
+  }
+ },
+ {
+  "id": 21,
+  "texte": "Salut,\nAuriez-vous l'amabilité d'établir un certificat attestant ma scolarité ?\nBien à vous,",
+  "intent": "attestation",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 22,
+  "texte": "Je suis Nadia El Fassi, CNE E133337174.\nPour renouveler ma carte de séjour, la préfecture demande un certificat de scolarité.\nRespectueusement,",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Nadia El Fassi",
+   "cne": "E133337174",
+   "date": null
+  }
+ },
+ {
+  "id": 23,
+  "texte": "Bonjour,\nJe suis Hugo Petit, CNE E135438436.\nJ'ai perdu mon attestation de scolarité, est-il possible d'en refaire une ?\nBien à vous,",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Hugo Petit",
+   "cne": "E135438436",
+   "date": null
+  }
+ },
+ {
+  "id": 24,
+  "texte": "Bonjour Madame, Monsieur,\nJe demande un document attestant que j'ai validé ma deuxième année.\nCordialement,",
+  "intent": "attestation",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 25,
+  "texte": "Merci d'éditer mon attestation, la convention de stage en dépend.\nMerci d'avance.",
+  "intent": "attestation",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 26,
+  "texte": "Bonjour Madame, Monsieur,\nMon club sportif universitaire veut une preuve que je suis scolarisé ici.\nLa date concernée est le 15 janvier 2027.\nMerci.",
+  "intent": "attestation",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": "2027-01-15"
+  }
+ },
+ {
+  "id": 27,
+  "texte": "Bonjour Madame, Monsieur,\nUn justificatif de scolarité est obligatoire pour mon assurance, pouvez-vous m'aider ?\nBien à vous,\nNadia El Fassi",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Nadia El Fassi",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 28,
+  "texte": "Madame, Monsieur,\nJe suis Nadia El Fassi, CNE E137574680.\nJe veux retirer une attestation de scolarité au guichet demain.\nLa date concernée est le 10 décembre 2026.\nRespectueusement,",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Nadia El Fassi",
+   "cne": "E137574680",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 29,
+  "texte": "Bonjour Madame, Monsieur,\nMon nom est Hugo Petit et mon code est E133694634.\nPouvez-vous certifier par écrit mon niveau d'études actuel ?\nMerci d'avance.",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Hugo Petit",
+   "cne": "E133694634",
+   "date": null
+  }
+ },
+ {
+  "id": 30,
+  "texte": "Bonjour,\nJe suis Sara Alami, CNE E135543670.\nSvp une attestation de réussite du semestre pour mon recruteur.\nJ'en ai besoin avant le 05/01/2027.\nRespectueusement,",
+  "intent": "attestation",
+  "entites": {
+   "nom": "Sara Alami",
+   "cne": "E135543670",
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 31,
+  "texte": "Bonjour Madame, Monsieur,\nQuand seront affichées les notes du module de bases de données ?\nMerci de répondre avant le 05/01/2027.\nMerci d'avance.\nMehdi Ouazzani",
+  "intent": "notes",
+  "entites": {
+   "nom": "Mehdi Ouazzani",
+   "cne": null,
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 32,
+  "texte": "Bonjour,\nJe m'appelle Youssef Bennani (CNE : E137231838).\nJe souhaite recevoir mon relevé de notes du premier semestre.\nCordialement,",
+  "intent": "notes",
+  "entites": {
+   "nom": "Youssef Bennani",
+   "cne": "E137231838",
+   "date": null
+  }
+ },
+ {
+  "id": 33,
+  "texte": "Mon nom est Salma Chraibi et mon code est E131651177.\nJe ne vois toujours pas ma note d'algorithmique sur la plateforme.\nJ'en ai besoin avant le 10 décembre 2026.\nMerci d'avance.",
+  "intent": "notes",
+  "entites": {
+   "nom": "Salma Chraibi",
+   "cne": "E131651177",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 34,
+  "texte": "Bonjour Madame, Monsieur,\nJe suis Nadia El Fassi, CNE E137526486.\nPouvez-vous me communiquer ma moyenne générale ?\nJ'en ai besoin avant le 10 décembre 2026.\nMerci.",
+  "intent": "notes",
+  "entites": {
+   "nom": "Nadia El Fassi",
+   "cne": "E137526486",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 35,
+  "texte": "Salut,\nLes résultats du rattrapage sont-ils disponibles ?\nCordialement,\nYoussef Bennani",
+  "intent": "notes",
+  "entites": {
+   "nom": "Youssef Bennani",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 36,
+  "texte": "Bonjour,\nJe m'appelle Karim Tazi (CNE : E132790237).\nJe voudrais savoir si j'ai validé le module de statistiques.\nJ'en ai besoin avant le 05/01/2027.\nMerci d'avance.",
+  "intent": "notes",
+  "entites": {
+   "nom": "Karim Tazi",
+   "cne": "E132790237",
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 37,
+  "texte": "Madame, Monsieur,\nJe m'appelle Sara Alami (CNE : E136550190).\nComment consulter ma copie d'examen de mathématiques ?\nLa date concernée est le 15 janvier 2027.\nRespectueusement,",
+  "intent": "notes",
+  "entites": {
+   "nom": "Sara Alami",
+   "cne": "E136550190",
+   "date": "2027-01-15"
+  }
+ },
+ {
+  "id": 38,
+  "texte": "Je m'appelle Mehdi Ouazzani (CNE : E138164991).\nMerci de m'envoyer mes notes du semestre 2.\nLa date concernée est le 10 décembre 2026.\nRespectueusement,",
+  "intent": "notes",
+  "entites": {
+   "nom": "Mehdi Ouazzani",
+   "cne": "E138164991",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 39,
+  "texte": "Bonjour,\nMon nom est Mehdi Ouazzani et mon code est E135261415.\nMa note de TP n'est pas encore saisie dans mon espace.\nRespectueusement,",
+  "intent": "notes",
+  "entites": {
+   "nom": "Mehdi Ouazzani",
+   "cne": "E135261415",
+   "date": null
+  }
+ },
+ {
+  "id": 40,
+  "texte": "Bonjour Madame, Monsieur,\nJe suis Sara Alami, CNE E138519948.\nJ'aimerais connaître mon classement dans la promotion.\nLa date concernée est le 10 décembre 2026.\nMerci d'avance.",
+  "intent": "notes",
+  "entites": {
+   "nom": "Sara Alami",
+   "cne": "E138519948",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 41,
+  "texte": "Madame, Monsieur,\nMon nom est Youssef Bennani et mon code est E139557567.\nQuand aura lieu la délibération du semestre ?\nMerci de répondre avant le 10 décembre 2026.\nRespectueusement,",
+  "intent": "notes",
+  "entites": {
+   "nom": "Youssef Bennani",
+   "cne": "E139557567",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 42,
+  "texte": "Salut,\nsvp les notes de java sont sorties ou pas encore ?\nMerci de répondre avant le 15 janvier 2027.\nMerci d'avance.",
+  "intent": "notes",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": "2027-01-15"
+  }
+ },
+ {
+  "id": 43,
+  "texte": "Bonsoir,\nJe demande un relevé de notes cacheté des trois années.\nJ'en ai besoin avant le 05/01/2027.\nCordialement,\nLina Berrada",
+  "intent": "notes",
+  "entites": {
+   "nom": "Lina Berrada",
+   "cne": null,
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 44,
+  "texte": "Madame, Monsieur,\nEst-ce que ma note de projet compte dans la moyenne affichée ?\nLa date concernée est le 10 décembre 2026.\nBien à vous,",
+  "intent": "notes",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 45,
+  "texte": "Bonjour Madame, Monsieur,\nLe résultat de mon examen d'anglais n'apparaît nulle part.\nMerci d'avance.",
+  "intent": "notes",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 46,
+  "texte": "Madame, Monsieur,\nJe voudrais une copie de mes bulletins de notes.\nRespectueusement,\nNadia El Fassi",
+  "intent": "notes",
+  "entites": {
+   "nom": "Nadia El Fassi",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 47,
+  "texte": "Bonjour,\nMon nom est Salma Chraibi et mon code est E139304682.\nCombien ai-je obtenu à l'examen de réseaux ?\nMerci de répondre avant le 10 décembre 2026.\nCordialement,",
+  "intent": "notes",
+  "entites": {
+   "nom": "Salma Chraibi",
+   "cne": "E139304682",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 48,
+  "texte": "Bonjour,\nJe m'appelle Mehdi Ouazzani (CNE : E139281552).\nLa plateforme affiche un module non validé, quelle est ma note exacte ?\nBien à vous,",
+  "intent": "notes",
+  "entites": {
+   "nom": "Mehdi Ouazzani",
+   "cne": "E139281552",
+   "date": null
+  }
+ },
+ {
+  "id": 49,
+  "texte": "Bonjour Madame, Monsieur,\nÀ quelle date publiez-vous les résultats définitifs ?\nJ'en ai besoin avant le 10 décembre 2026.\nMerci.\nSalma Chraibi",
+  "intent": "notes",
+  "entites": {
+   "nom": "Salma Chraibi",
+   "cne": null,
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 50,
+  "texte": "Bonsoir,\nJe suis Sara Alami, CNE E130059486.\nJe cherche mon relevé de notes de l'année dernière.\nBien à vous,",
+  "intent": "notes",
+  "entites": {
+   "nom": "Sara Alami",
+   "cne": "E130059486",
+   "date": null
+  }
+ },
+ {
+  "id": 51,
+  "texte": "Bonjour Madame, Monsieur,\nPouvez-vous me dire si je passe au rattrapage ?\nCordialement,\nMehdi Ouazzani",
+  "intent": "notes",
+  "entites": {
+   "nom": "Mehdi Ouazzani",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 52,
+  "texte": "Bonjour,\nMes crédits du semestre 3 ne sont pas visibles.\nRespectueusement,\nYoussef Bennani",
+  "intent": "notes",
+  "entites": {
+   "nom": "Youssef Bennani",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 53,
+  "texte": "Salut,\nJe m'appelle Inès Laurent (CNE : E137210624).\nJe souhaite vérifier les coefficients appliqués à mes notes.\nCordialement,",
+  "intent": "notes",
+  "entites": {
+   "nom": "Inès Laurent",
+   "cne": "E137210624",
+   "date": null
+  }
+ },
+ {
+  "id": 54,
+  "texte": "Bonsoir,\nEst-il possible d'avoir les notes du contrôle continu de chimie ?\nRespectueusement,\nKarim Tazi",
+  "intent": "notes",
+  "entites": {
+   "nom": "Karim Tazi",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 55,
+  "texte": "Madame, Monsieur,\nLe relevé de notes en anglais est-il disponible ?\nJ'en ai besoin avant le 10 décembre 2026.\nMerci.",
+  "intent": "notes",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 56,
+  "texte": "Bonjour,\nMon dossier de master demande mes moyennes par semestre.\nMerci d'avance.\nInès Laurent",
+  "intent": "notes",
+  "entites": {
+   "nom": "Inès Laurent",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 57,
+  "texte": "Bonsoir,\nJe suis Inès Laurent, CNE E131813543.\nJ'attends la note de mon mémoire depuis trois semaines.\nMerci d'avance.",
+  "intent": "notes",
+  "entites": {
+   "nom": "Inès Laurent",
+   "cne": "E131813543",
+   "date": null
+  }
+ },
+ {
+  "id": 58,
+  "texte": "Bonjour Madame, Monsieur,\nJe suis Thomas Girard, CNE E135866294.\nOù trouver les résultats de la session ordinaire ?\nJ'en ai besoin avant le 15 janvier 2027.\nMerci.",
+  "intent": "notes",
+  "entites": {
+   "nom": "Thomas Girard",
+   "cne": "E135866294",
+   "date": "2027-01-15"
+  }
+ },
+ {
+  "id": 59,
+  "texte": "Bonsoir,\nJe ne comprends pas comment ma moyenne de 11,4 a été calculée.\nLa date concernée est le 15 janvier 2027.\nMerci.",
+  "intent": "notes",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": "2027-01-15"
+  }
+ },
+ {
+  "id": 60,
+  "texte": "Pouvez-vous confirmer ma note de 14 en probabilités ?\nJ'en ai besoin avant le 05/01/2027.\nRespectueusement,",
+  "intent": "notes",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 61,
+  "texte": "Bonsoir,\nJe serai absent au cours de lundi à cause d'un rendez-vous médical.\nMerci de répondre avant le 05/01/2027.\nRespectueusement,\nSara Alami",
+  "intent": "absence",
+  "entites": {
+   "nom": "Sara Alami",
+   "cne": null,
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 62,
+  "texte": "Salut,\nVeuillez trouver ci-joint le certificat médical justifiant mon absence.\nLa date concernée est le 10 décembre 2026.\nMerci.",
+  "intent": "absence",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 63,
+  "texte": "Bonjour,\nJe n'ai pas pu assister au TP d'hier car j'étais malade.\nMerci d'avance.\nNadia El Fassi",
+  "intent": "absence",
+  "entites": {
+   "nom": "Nadia El Fassi",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 64,
+  "texte": "Bonsoir,\nJe souhaite justifier mon absence à l'examen de physique.\nRespectueusement,",
+  "intent": "absence",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 65,
+  "texte": "Bonsoir,\nSuite au décès de mon grand-père, je ne pourrai pas venir cette semaine.\nLa date concernée est le 05/01/2027.\nMerci.\nSalma Chraibi",
+  "intent": "absence",
+  "entites": {
+   "nom": "Salma Chraibi",
+   "cne": null,
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 66,
+  "texte": "Bonsoir,\nJ'ai raté le contrôle à cause d'une grève des transports.\nMerci de répondre avant le 15 janvier 2027.\nMerci d'avance.\nLina Berrada",
+  "intent": "absence",
+  "entites": {
+   "nom": "Lina Berrada",
+   "cne": null,
+   "date": "2027-01-15"
+  }
+ },
+ {
+  "id": 67,
+  "texte": "Salut,\nJe suis Hugo Petit, CNE E135049101.\nJe suis hospitalisée et ne peux pas me présenter à l'examen.\nMerci de répondre avant le 10 décembre 2026.\nRespectueusement,",
+  "intent": "absence",
+  "entites": {
+   "nom": "Hugo Petit",
+   "cne": "E135049101",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 68,
+  "texte": "Salut,\nJe m'appelle Salma Chraibi (CNE : E135406444).\nComment déposer un justificatif d'absence ?\nRespectueusement,",
+  "intent": "absence",
+  "entites": {
+   "nom": "Salma Chraibi",
+   "cne": "E135406444",
+   "date": null
+  }
+ },
+ {
+  "id": 69,
+  "texte": "Madame, Monsieur,\nMon train a été annulé, je manquerai la séance de ce matin.\nLa date concernée est le 15 janvier 2027.\nRespectueusement,\nMehdi Ouazzani",
+  "intent": "absence",
+  "entites": {
+   "nom": "Mehdi Ouazzani",
+   "cne": null,
+   "date": "2027-01-15"
+  }
+ },
+ {
+  "id": 70,
+  "texte": "Bonsoir,\nJ'ai la grippe, le médecin m'a prescrit trois jours de repos.\nJ'en ai besoin avant le 10 décembre 2026.\nCordialement,\nYoussef Bennani",
+  "intent": "absence",
+  "entites": {
+   "nom": "Youssef Bennani",
+   "cne": null,
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 71,
+  "texte": "Bonjour,\nOn m'a noté absent alors que j'ai un arrêt maladie.\nMerci.\nKarim Tazi",
+  "intent": "absence",
+  "entites": {
+   "nom": "Karim Tazi",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 72,
+  "texte": "Madame, Monsieur,\nMon nom est Salma Chraibi et mon code est E139658155.\nJe participe à une compétition sportive et ne serai pas présent vendredi.\nMerci.",
+  "intent": "absence",
+  "entites": {
+   "nom": "Salma Chraibi",
+   "cne": "E139658155",
+   "date": null
+  }
+ },
+ {
+  "id": 73,
+  "texte": "Bonjour Madame, Monsieur,\nPuis-je être excusé pour la séance de TD de jeudi ?\nCordialement,",
+  "intent": "absence",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 74,
+  "texte": "Madame, Monsieur,\nbjr je peux pas venir demain je suis malade\nMerci.",
+  "intent": "absence",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 75,
+  "texte": "Bonjour,\nJe vous informe de mon absence pour convocation au tribunal.\nMerci de répondre avant le 10 décembre 2026.\nRespectueusement,",
+  "intent": "absence",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 76,
+  "texte": "Salut,\nMon enfant est malade, je dois rester à la maison aujourd'hui.\nRespectueusement,",
+  "intent": "absence",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 77,
+  "texte": "Je voudrais savoir le délai pour remettre un certificat médical.\nMerci d'avance.",
+  "intent": "absence",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 78,
+  "texte": "Je suis Thomas Girard, CNE E137550917.\nJe n'étais pas présente au partiel suite à un accident de voiture.\nBien à vous,",
+  "intent": "absence",
+  "entites": {
+   "nom": "Thomas Girard",
+   "cne": "E137550917",
+   "date": null
+  }
+ },
+ {
+  "id": 79,
+  "texte": "Salut,\nJe suis Thomas Girard, CNE E134013879.\nMerci d'excuser mon retard et mon absence au premier cours.\nMerci d'avance.",
+  "intent": "absence",
+  "entites": {
+   "nom": "Thomas Girard",
+   "cne": "E134013879",
+   "date": null
+  }
+ },
+ {
+  "id": 80,
+  "texte": "Bonsoir,\nJ'ai un entretien de stage qui tombe pendant le cours de demain.\nJ'en ai besoin avant le 10 décembre 2026.\nMerci.",
+  "intent": "absence",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 81,
+  "texte": "Je m'appelle Inès Laurent (CNE : E133589533).\nJe dois m'absenter deux semaines pour une opération chirurgicale.\nMerci de répondre avant le 05/01/2027.\nCordialement,",
+  "intent": "absence",
+  "entites": {
+   "nom": "Inès Laurent",
+   "cne": "E133589533",
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 82,
+  "texte": "Bonjour Madame, Monsieur,\nVoici le justificatif pour les heures manquées la semaine passée.\nCordialement,",
+  "intent": "absence",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 83,
+  "texte": "Salut,\nJe m'appelle Lina Berrada (CNE : E138002392).\nJe ne pourrai pas être là à la soutenance blanche pour raison familiale.\nMerci de répondre avant le 05/01/2027.\nRespectueusement,",
+  "intent": "absence",
+  "entites": {
+   "nom": "Lina Berrada",
+   "cne": "E138002392",
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 84,
+  "texte": "J'ai manqué le rattrapage car j'étais souffrant, voici l'ordonnance.\nMerci.\nMehdi Ouazzani",
+  "intent": "absence",
+  "entites": {
+   "nom": "Mehdi Ouazzani",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 85,
+  "texte": "Bonjour Madame, Monsieur,\nJe m'appelle Camille Moreau (CNE : E137312114).\nCombien d'absences non justifiées sont tolérées avant exclusion du module ?\nMerci de répondre avant le 15 janvier 2027.\nMerci d'avance.",
+  "intent": "absence",
+  "entites": {
+   "nom": "Camille Moreau",
+   "cne": "E137312114",
+   "date": "2027-01-15"
+  }
+ },
+ {
+  "id": 86,
+  "texte": "Madame, Monsieur,\nJe m'appelle Inès Laurent (CNE : E138961107).\nJe suis bloqué à l'étranger et ne peux pas rejoindre les cours cette semaine.\nCordialement,",
+  "intent": "absence",
+  "entites": {
+   "nom": "Inès Laurent",
+   "cne": "E138961107",
+   "date": null
+  }
+ },
+ {
+  "id": 87,
+  "texte": "Bonjour,\nJe m'appelle Salma Chraibi (CNE : E137190929).\nJe demande une dispense d'assiduité car je travaille le matin.\nMerci de répondre avant le 05/01/2027.\nBien à vous,",
+  "intent": "absence",
+  "entites": {
+   "nom": "Salma Chraibi",
+   "cne": "E137190929",
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 88,
+  "texte": "Bonjour Madame, Monsieur,\nJe m'appelle Thomas Girard (CNE : E135483562).\nMon certificat médical couvre les journées manquées du mois dernier.\nMerci de répondre avant le 05/01/2027.\nCordialement,",
+  "intent": "absence",
+  "entites": {
+   "nom": "Thomas Girard",
+   "cne": "E135483562",
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 89,
+  "texte": "Madame, Monsieur,\nJe m'appelle Sara Alami (CNE : E139049949).\nJe serai en retard puis absent l'après-midi pour des soins dentaires.\nLa date concernée est le 10 décembre 2026.\nCordialement,",
+  "intent": "absence",
+  "entites": {
+   "nom": "Sara Alami",
+   "cne": "E139049949",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 90,
+  "texte": "Bonjour,\nLa fièvre m'a empêché de passer le contrôle de mardi.\nMerci d'avance.",
+  "intent": "absence",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 91,
+  "texte": "Bonjour Madame, Monsieur,\nComment me réinscrire en deuxième année ?\nMerci de répondre avant le 15 janvier 2027.\nBien à vous,\nThomas Girard",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Thomas Girard",
+   "cne": null,
+   "date": "2027-01-15"
+  }
+ },
+ {
+  "id": 92,
+  "texte": "Bonjour Madame, Monsieur,\nJe souhaite connaître les pièces nécessaires au dossier d'inscription.\nJ'en ai besoin avant le 05/01/2027.\nRespectueusement,\nHugo Petit",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Hugo Petit",
+   "cne": null,
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 93,
+  "texte": "Bonjour,\nLes inscriptions en master sont-elles encore ouvertes ?\nMerci.\nCamille Moreau",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Camille Moreau",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 94,
+  "texte": "Je voudrais changer de filière et passer en génie logiciel.\nMerci d'avance.\nKarim Tazi",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Karim Tazi",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 95,
+  "texte": "Bonjour,\nQuel est le montant des frais d'inscription ?\nCordialement,",
+  "intent": "inscription",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 96,
+  "texte": "Salut,\nMon paiement de frais de scolarité n'a pas été pris en compte dans l'inscription.\nCordialement,\nSara Alami",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Sara Alami",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 97,
+  "texte": "Salut,\nJe m'appelle Salma Chraibi (CNE : E135724909).\nJe n'arrive pas à valider mon inscription pédagogique en ligne.\nCordialement,",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Salma Chraibi",
+   "cne": "E135724909",
+   "date": null
+  }
+ },
+ {
+  "id": 98,
+  "texte": "Madame, Monsieur,\nJe veux m'inscrire au module optionnel d'intelligence artificielle.\nRespectueusement,\nOmar Idrissi",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Omar Idrissi",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 99,
+  "texte": "Est-ce que je peux m'inscrire avec un baccalauréat étranger ?\nRespectueusement,\nCamille Moreau",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Camille Moreau",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 100,
+  "texte": "Bonsoir,\nJ'ai raté la date limite de réinscription, que puis-je faire ?\nJ'en ai besoin avant le 05/01/2027.\nMerci.",
+  "intent": "inscription",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 101,
+  "texte": "Salut,\nJe m'appelle Hugo Petit (CNE : E136358385).\nJe souhaite annuler mon inscription pour cette année.\nMerci d'avance.",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Hugo Petit",
+   "cne": "E136358385",
+   "date": null
+  }
+ },
+ {
+  "id": 102,
+  "texte": "Madame, Monsieur,\nComment demander un transfert vers votre établissement ?\nLa date concernée est le 15 janvier 2027.\nBien à vous,\nKarim Tazi",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Karim Tazi",
+   "cne": null,
+   "date": "2027-01-15"
+  }
+ },
+ {
+  "id": 103,
+  "texte": "Salut,\nsvp c quand la reinscription pour les L3\nMerci de répondre avant le 15 janvier 2027.\nMerci.",
+  "intent": "inscription",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": "2027-01-15"
+  }
+ },
+ {
+  "id": 104,
+  "texte": "Salut,\nPuis-je payer mon inscription en deux fois ?\nCordialement,\nKarim Tazi",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Karim Tazi",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 105,
+  "texte": "Bonjour,\nJe suis Camille Moreau, CNE E133717770.\nJe veux suspendre mes études un an et me réinscrire ensuite.\nMerci de répondre avant le 15 janvier 2027.\nMerci.",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Camille Moreau",
+   "cne": "E133717770",
+   "date": "2027-01-15"
+  }
+ },
+ {
+  "id": 106,
+  "texte": "Salut,\nMon nom est Nadia El Fassi et mon code est E135767292.\nMon dossier de candidature est-il complet ?\nBien à vous,",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Nadia El Fassi",
+   "cne": "E135767292",
+   "date": null
+  }
+ },
+ {
+  "id": 107,
+  "texte": "Je suis Thomas Girard, CNE E134545223.\nJe suis admis en licence, quelles sont les étapes suivantes pour finaliser ?\nMerci de répondre avant le 10 décembre 2026.\nCordialement,",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Thomas Girard",
+   "cne": "E134545223",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 108,
+  "texte": "Mon nom est Nadia El Fassi et mon code est E133106298.\nLe formulaire de réinscription affiche une erreur à la dernière page.\nRespectueusement,",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Nadia El Fassi",
+   "cne": "E133106298",
+   "date": null
+  }
+ },
+ {
+  "id": 109,
+  "texte": "Salut,\nJe demande à être transféré du groupe A au groupe B.\nBien à vous,",
+  "intent": "inscription",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 110,
+  "texte": "Bonjour Madame, Monsieur,\nMon nom est Omar Idrissi et mon code est E133010529.\nOù déposer les originaux de mon baccalauréat pour m'inscrire ?\nBien à vous,",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Omar Idrissi",
+   "cne": "E133010529",
+   "date": null
+  }
+ },
+ {
+  "id": 111,
+  "texte": "Bonjour,\nJe suis Sara Alami, CNE E139283822.\nJe voudrais reprendre mes études après deux ans d'arrêt.\nMerci.",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Sara Alami",
+   "cne": "E139283822",
+   "date": null
+  }
+ },
+ {
+  "id": 112,
+  "texte": "Bonjour,\nJe m'appelle Sara Alami (CNE : E139631199).\nLa préinscription en ligne suffit-elle pour être admis ?\nMerci d'avance.",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Sara Alami",
+   "cne": "E139631199",
+   "date": null
+  }
+ },
+ {
+  "id": 113,
+  "texte": "Bonjour,\nJe suis Camille Moreau, CNE E138014965.\nJe souhaite ajouter une seconde langue à mon inscription pédagogique.\nCordialement,",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Camille Moreau",
+   "cne": "E138014965",
+   "date": null
+  }
+ },
+ {
+  "id": 114,
+  "texte": "Salut,\nMon nom est Salma Chraibi et mon code est E130899411.\nQuelles sont les conditions d'admission en cycle ingénieur ?\nCordialement,",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Salma Chraibi",
+   "cne": "E130899411",
+   "date": null
+  }
+ },
+ {
+  "id": 115,
+  "texte": "Bonjour Madame, Monsieur,\nJ'ai envoyé mon dossier, quand mon inscription sera-t-elle confirmée ?\nRespectueusement,\nYoussef Bennani",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Youssef Bennani",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 116,
+  "texte": "Bonjour Madame, Monsieur,\nJe m'appelle Nadia El Fassi (CNE : E136381684).\nJe voudrais modifier mes choix de modules pour le semestre prochain.\nMerci de répondre avant le 15 janvier 2027.\nBien à vous,",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Nadia El Fassi",
+   "cne": "E136381684",
+   "date": "2027-01-15"
+  }
+ },
+ {
+  "id": 117,
+  "texte": "Salut,\nUn étudiant salarié peut-il s'inscrire en formation du soir ?\nMerci d'avance.\nHugo Petit",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Hugo Petit",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 118,
+  "texte": "Je dois retirer mon dossier pour m'inscrire dans une autre université.\nLa date concernée est le 10 décembre 2026.\nCordialement,\nKarim Tazi",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Karim Tazi",
+   "cne": null,
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 119,
+  "texte": "Bonjour Madame, Monsieur,\nMon nom est Sara Alami et mon code est E136853787.\nCombien de photos faut-il pour le dossier d'admission ?\nCordialement,",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Sara Alami",
+   "cne": "E136853787",
+   "date": null
+  }
+ },
+ {
+  "id": 120,
+  "texte": "Bonjour Madame, Monsieur,\nMa carte d'étudiant dépend de ma réinscription, comment la finaliser ?\nMerci d'avance.\nCamille Moreau",
+  "intent": "inscription",
+  "entites": {
+   "nom": "Camille Moreau",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 121,
+  "texte": "Bonsoir,\nJe conteste ma note de 6 en analyse, je demande une nouvelle correction.\nMerci.\nSalma Chraibi",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Salma Chraibi",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 122,
+  "texte": "Bonjour,\nJe suis très déçu, personne ne répond à mes messages depuis un mois.\nMerci d'avance.\nNadia El Fassi",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Nadia El Fassi",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 123,
+  "texte": "Bonjour,\nIl y a une erreur dans mon relevé, mon nom est mal orthographié.\nRespectueusement,\nSara Alami",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Sara Alami",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 124,
+  "texte": "Bonsoir,\nJe m'appelle Thomas Girard (CNE : E132086308).\nC'est inadmissible, la salle était fermée le jour de l'examen.\nBien à vous,",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Thomas Girard",
+   "cne": "E132086308",
+   "date": null
+  }
+ },
+ {
+  "id": 125,
+  "texte": "Salut,\nMon nom est Nadia El Fassi et mon code est E138284509.\nJe tiens à signaler le comportement inacceptable d'un surveillant.\nLa date concernée est le 05/01/2027.\nBien à vous,",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Nadia El Fassi",
+   "cne": "E138284509",
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 126,
+  "texte": "Salut,\nMon nom est Camille Moreau et mon code est E130433940.\nJ'ai payé deux fois et vous refusez de me rembourser.\nRespectueusement,",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Camille Moreau",
+   "cne": "E130433940",
+   "date": null
+  }
+ },
+ {
+  "id": 127,
+  "texte": "Salut,\nJe dépose une réclamation officielle concernant la correction de ma copie.\nMerci d'avance.\nSara Alami",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Sara Alami",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 128,
+  "texte": "Madame, Monsieur,\nVotre service a perdu mon dossier, c'est la deuxième fois.\nMerci de répondre avant le 15 janvier 2027.\nMerci.",
+  "intent": "reclamation",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": "2027-01-15"
+  }
+ },
+ {
+  "id": 129,
+  "texte": "Bonjour,\nJe m'appelle Thomas Girard (CNE : E135837817).\nJe proteste contre mon exclusion du module, elle est injuste.\nMerci d'avance.",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Thomas Girard",
+   "cne": "E135837817",
+   "date": null
+  }
+ },
+ {
+  "id": 130,
+  "texte": "Bonsoir,\nJe m'appelle Lina Berrada (CNE : E138312590).\nLe chauffage est en panne depuis des semaines dans l'amphi, c'est scandaleux.\nRespectueusement,",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Lina Berrada",
+   "cne": "E138312590",
+   "date": null
+  }
+ },
+ {
+  "id": 131,
+  "texte": "Bonjour,\nJe m'appelle Thomas Girard (CNE : E131477398).\nMa note affichée est 8 alors que ma copie porte 12, merci de corriger.\nLa date concernée est le 05/01/2027.\nCordialement,",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Thomas Girard",
+   "cne": "E131477398",
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 132,
+  "texte": "Je suis Nadia El Fassi, CNE E137750676.\nJe suis mécontent de l'accueil reçu au guichet ce matin.\nRespectueusement,",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Nadia El Fassi",
+   "cne": "E137750676",
+   "date": null
+  }
+ },
+ {
+  "id": 133,
+  "texte": "Madame, Monsieur,\nOn m'a compté absent à un examen que j'ai passé, je demande rectification.\nJ'en ai besoin avant le 15 janvier 2027.\nBien à vous,\nSalma Chraibi",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Salma Chraibi",
+   "cne": null,
+   "date": "2027-01-15"
+  }
+ },
+ {
+  "id": 134,
+  "texte": "Madame, Monsieur,\nMon nom est Mehdi Ouazzani et mon code est E138132114.\nJe réclame le remboursement des frais prélevés par erreur.\nMerci d'avance.",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Mehdi Ouazzani",
+   "cne": "E138132114",
+   "date": null
+  }
+ },
+ {
+  "id": 135,
+  "texte": "L'emploi du temps change chaque semaine sans prévenir, cela devient insupportable.\nCordialement,\nInès Laurent",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Inès Laurent",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 136,
+  "texte": "Bonjour Madame, Monsieur,\nJe souhaite faire un recours contre la décision du jury.\nMerci d'avance.",
+  "intent": "reclamation",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 137,
+  "texte": "Madame, Monsieur,\nc abusé ca fait 3 fois que je demande et aucune reponse\nMerci de répondre avant le 05/01/2027.\nMerci d'avance.\nMehdi Ouazzani",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Mehdi Ouazzani",
+   "cne": null,
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 138,
+  "texte": "Madame, Monsieur,\nMon nom est Nadia El Fassi et mon code est E132426689.\nLe total de mes points a été mal additionné, je demande révision.\nMerci d'avance.",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Nadia El Fassi",
+   "cne": "E132426689",
+   "date": null
+  }
+ },
+ {
+  "id": 139,
+  "texte": "Bonjour,\nMon nom est Camille Moreau et mon code est E136961578.\nVotre plateforme plante tout le temps et j'ai perdu mon devoir.\nMerci de répondre avant le 10 décembre 2026.\nBien à vous,",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Camille Moreau",
+   "cne": "E136961578",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 140,
+  "texte": "Salut,\nJe me plains du bruit des travaux pendant les épreuves.\nMerci.",
+  "intent": "reclamation",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 141,
+  "texte": "Bonsoir,\nJe trouve anormal que certains étudiants aient eu plus de temps que nous.\nBien à vous,\nOmar Idrissi",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Omar Idrissi",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 142,
+  "texte": "Bonjour Madame, Monsieur,\nMon attestation comporte une date de naissance fausse, corrigez-la.\nJ'en ai besoin avant le 05/01/2027.\nBien à vous,\nMehdi Ouazzani",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Mehdi Ouazzani",
+   "cne": null,
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 143,
+  "texte": "Mon nom est Thomas Girard et mon code est E136395997.\nJe refuse cette sanction disciplinaire et demande à être entendu.\nMerci d'avance.",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Thomas Girard",
+   "cne": "E136395997",
+   "date": null
+  }
+ },
+ {
+  "id": 144,
+  "texte": "Madame, Monsieur,\nAucun ordinateur ne fonctionne en salle de TP, nous payons pourtant des frais.\nCordialement,\nSara Alami",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Sara Alami",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 145,
+  "texte": "Madame, Monsieur,\nJe veux porter plainte pour discrimination lors de l'oral.\nMerci de répondre avant le 10 décembre 2026.\nMerci d'avance.",
+  "intent": "reclamation",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 146,
+  "texte": "Bonjour,\nMon nom est Thomas Girard et mon code est E134446344.\nVous m'avez donné une mauvaise information et j'ai manqué le délai.\nCordialement,",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Thomas Girard",
+   "cne": "E134446344",
+   "date": null
+  }
+ },
+ {
+  "id": 147,
+  "texte": "Bonsoir,\nJe m'appelle Salma Chraibi (CNE : E138952696).\nJ'exige une explication sur le rejet de mon recours.\nMerci.",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Salma Chraibi",
+   "cne": "E138952696",
+   "date": null
+  }
+ },
+ {
+  "id": 148,
+  "texte": "Salut,\nMon nom est Sara Alami et mon code est E131147909.\nLa bibliothèque m'a facturé un livre que j'ai rendu.\nMerci d'avance.",
+  "intent": "reclamation",
+  "entites": {
+   "nom": "Sara Alami",
+   "cne": "E131147909",
+   "date": null
+  }
+ },
+ {
+  "id": 149,
+  "texte": "Mon dossier est bloqué à cause d'une faute de vos services.\nCordialement,",
+  "intent": "reclamation",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 150,
+  "texte": "Madame, Monsieur,\nJe souhaite contester le zéro attribué pour fraude, je n'ai pas triché.\nMerci de répondre avant le 10 décembre 2026.\nBien à vous,",
+  "intent": "reclamation",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 151,
+  "texte": "Bonsoir,\nJe m'appelle Lina Berrada (CNE : E132442255).\nQuels sont les horaires d'ouverture du secrétariat ?\nMerci d'avance.",
+  "intent": "question",
+  "entites": {
+   "nom": "Lina Berrada",
+   "cne": "E132442255",
+   "date": null
+  }
+ },
+ {
+  "id": 152,
+  "texte": "Bonjour Madame, Monsieur,\nOù se trouve la bibliothèque universitaire ?\nMerci d'avance.\nInès Laurent",
+  "intent": "question",
+  "entites": {
+   "nom": "Inès Laurent",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 153,
+  "texte": "Madame, Monsieur,\nMon nom est Hugo Petit et mon code est E132401116.\nQuelle est la date des vacances de printemps ?\nLa date concernée est le 05/01/2027.\nCordialement,",
+  "intent": "question",
+  "entites": {
+   "nom": "Hugo Petit",
+   "cne": "E132401116",
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 154,
+  "texte": "Madame, Monsieur,\nJe m'appelle Camille Moreau (CNE : E139170395).\nComment obtenir un accès au wifi du campus ?\nRespectueusement,",
+  "intent": "question",
+  "entites": {
+   "nom": "Camille Moreau",
+   "cne": "E139170395",
+   "date": null
+  }
+ },
+ {
+  "id": 155,
+  "texte": "Bonsoir,\nÀ qui dois-je m'adresser pour trouver un stage ?\nBien à vous,\nSalma Chraibi",
+  "intent": "question",
+  "entites": {
+   "nom": "Salma Chraibi",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 156,
+  "texte": "Bonjour Madame, Monsieur,\nJe m'appelle Lina Berrada (CNE : E138106886).\nY a-t-il un restaurant universitaire ouvert le samedi ?\nRespectueusement,",
+  "intent": "question",
+  "entites": {
+   "nom": "Lina Berrada",
+   "cne": "E138106886",
+   "date": null
+  }
+ },
+ {
+  "id": 157,
+  "texte": "Bonsoir,\nMon nom est Mehdi Ouazzani et mon code est E134953150.\nQuand commencent les cours du second semestre ?\nCordialement,",
+  "intent": "question",
+  "entites": {
+   "nom": "Mehdi Ouazzani",
+   "cne": "E134953150",
+   "date": null
+  }
+ },
+ {
+  "id": 158,
+  "texte": "Salut,\nComment réinitialiser mon mot de passe de la messagerie ?\nBien à vous,",
+  "intent": "question",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 159,
+  "texte": "Bonjour Madame, Monsieur,\nJe suis Hugo Petit, CNE E135910964.\nExiste-t-il un club de robotique sur le campus ?\nMerci d'avance.",
+  "intent": "question",
+  "entites": {
+   "nom": "Hugo Petit",
+   "cne": "E135910964",
+   "date": null
+  }
+ },
+ {
+  "id": 160,
+  "texte": "Je m'appelle Youssef Bennani (CNE : E130661401).\nQuel bus dessert la faculté des sciences ?\nLa date concernée est le 05/01/2027.\nMerci d'avance.",
+  "intent": "question",
+  "entites": {
+   "nom": "Youssef Bennani",
+   "cne": "E130661401",
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 161,
+  "texte": "Bonjour,\nLe parking est-il gratuit pour les étudiants ?\nLa date concernée est le 10 décembre 2026.\nBien à vous,\nCamille Moreau",
+  "intent": "question",
+  "entites": {
+   "nom": "Camille Moreau",
+   "cne": null,
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 162,
+  "texte": "Salut,\nComment contacter le responsable de la filière informatique ?\nMerci de répondre avant le 05/01/2027.\nBien à vous,",
+  "intent": "question",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 163,
+  "texte": "Bonjour,\nJe suis Thomas Girard, CNE E131263313.\nbjr c quoi le numero du service scolarité\nMerci.",
+  "intent": "question",
+  "entites": {
+   "nom": "Thomas Girard",
+   "cne": "E131263313",
+   "date": null
+  }
+ },
+ {
+  "id": 164,
+  "texte": "Salut,\nProposez-vous des cours de langue gratuits ?\nJ'en ai besoin avant le 15 janvier 2027.\nMerci.\nOmar Idrissi",
+  "intent": "question",
+  "entites": {
+   "nom": "Omar Idrissi",
+   "cne": null,
+   "date": "2027-01-15"
+  }
+ },
+ {
+  "id": 165,
+  "texte": "Bonsoir,\nOù puis-je consulter le calendrier universitaire ?\nBien à vous,\nSalma Chraibi",
+  "intent": "question",
+  "entites": {
+   "nom": "Salma Chraibi",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 166,
+  "texte": "Bonjour,\nMon nom est Salma Chraibi et mon code est E133922880.\nDans quelle salle a lieu la conférence de demain ?\nRespectueusement,",
+  "intent": "question",
+  "entites": {
+   "nom": "Salma Chraibi",
+   "cne": "E133922880",
+   "date": null
+  }
+ },
+ {
+  "id": 167,
+  "texte": "Bonsoir,\nComment fonctionne le programme d'échange international ?\nMerci.\nHugo Petit",
+  "intent": "question",
+  "entites": {
+   "nom": "Hugo Petit",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 168,
+  "texte": "Je suis Camille Moreau, CNE E136850067.\nLa salle de sport est-elle accessible à tous ?\nBien à vous,",
+  "intent": "question",
+  "entites": {
+   "nom": "Camille Moreau",
+   "cne": "E136850067",
+   "date": null
+  }
+ },
+ {
+  "id": 169,
+  "texte": "Madame, Monsieur,\nMon nom est Youssef Bennani et mon code est E131630611.\nQuelles bourses sont proposées par l'établissement ?\nMerci de répondre avant le 05/01/2027.\nRespectueusement,",
+  "intent": "question",
+  "entites": {
+   "nom": "Youssef Bennani",
+   "cne": "E131630611",
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 170,
+  "texte": "Madame, Monsieur,\nEst-ce que le campus est ouvert pendant les jours fériés ?\nMerci.",
+  "intent": "question",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 171,
+  "texte": "Salut,\nJe m'appelle Lina Berrada (CNE : E134693260).\nComment réserver une salle de travail en groupe ?\nJ'en ai besoin avant le 05/01/2027.\nBien à vous,",
+  "intent": "question",
+  "entites": {
+   "nom": "Lina Berrada",
+   "cne": "E134693260",
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 172,
+  "texte": "Bonjour,\nPeut-on imprimer des documents à la bibliothèque ?\nBien à vous,\nSalma Chraibi",
+  "intent": "question",
+  "entites": {
+   "nom": "Salma Chraibi",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 173,
+  "texte": "Bonjour,\nJe suis Lina Berrada, CNE E134628522.\nQui est le doyen de la faculté ?\nMerci.",
+  "intent": "question",
+  "entites": {
+   "nom": "Lina Berrada",
+   "cne": "E134628522",
+   "date": null
+  }
+ },
+ {
+  "id": 174,
+  "texte": "Bonjour,\nComment rejoindre l'association des étudiants ?\nCordialement,\nSalma Chraibi",
+  "intent": "question",
+  "entites": {
+   "nom": "Salma Chraibi",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 175,
+  "texte": "Bonjour,\nAvez-vous un service d'orientation ou de psychologue ?\nMerci d'avance.",
+  "intent": "question",
+  "entites": {
+   "nom": null,
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 176,
+  "texte": "Bonjour,\nQuel logiciel utilise-t-on pour les cours à distance ?\nMerci d'avance.\nNadia El Fassi",
+  "intent": "question",
+  "entites": {
+   "nom": "Nadia El Fassi",
+   "cne": null,
+   "date": null
+  }
+ },
+ {
+  "id": 177,
+  "texte": "Bonsoir,\nJe suis Inès Laurent, CNE E139998912.\nOù récupérer un objet perdu ?\nRespectueusement,",
+  "intent": "question",
+  "entites": {
+   "nom": "Inès Laurent",
+   "cne": "E139998912",
+   "date": null
+  }
+ },
+ {
+  "id": 178,
+  "texte": "Bonsoir,\nQuelle est l'adresse postale de l'université ?\nMerci de répondre avant le 10 décembre 2026.\nMerci d'avance.\nInès Laurent",
+  "intent": "question",
+  "entites": {
+   "nom": "Inès Laurent",
+   "cne": null,
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "id": 179,
+  "texte": "Salut,\nJe suis Omar Idrissi, CNE E130264762.\nLe logement en résidence est-il géré par vos services ?\nLa date concernée est le 05/01/2027.\nCordialement,",
+  "intent": "question",
+  "entites": {
+   "nom": "Omar Idrissi",
+   "cne": "E130264762",
+   "date": "2027-01-05"
+  }
+ },
+ {
+  "id": 180,
+  "texte": "Je m'appelle Youssef Bennani (CNE : E137990081).\nQuelles sont les règles d'accès à la médiathèque ?\nCordialement,",
+  "intent": "question",
+  "entites": {
+   "nom": "Youssef Bennani",
+   "cne": "E137990081",
+   "date": null
+  }
+ }
+]

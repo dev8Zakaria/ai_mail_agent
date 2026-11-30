@@ -1,0 +1,11 @@
+.env
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+.venv/
+backend/storage/*
+!backend/storage/.gitkeep
+.claude/
+*.tsbuildinfo
+*.log
