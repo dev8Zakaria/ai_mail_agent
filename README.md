@@ -2,6 +2,10 @@
 
 Application web locale qui analyse un email d'étudiant, choisit une action et demande une approbation humaine avant de l'exécuter.
 
+Rapport : [PDF](rapport/Rapport_Agent_Scolarite.pdf) · [Word](rapport/Rapport_Agent_Scolarite.docx)
+
+![Interface](rapport/images/02-attestation-proposition.png)
+
 ## Architecture
 
 ```text

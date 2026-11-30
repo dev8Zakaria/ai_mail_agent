@@ -1,0 +1,16 @@
+OK  Attestation complète et urgente | create_certificate → create_certificate | intent attestation 
+OK  Attestation sans CNE | draft_reply → draft_reply | intent attestation 
+OK  Contestation de note | create_ticket → create_ticket | intent reclamation 
+OK  Absence justifiée à un examen | create_ticket → create_ticket | intent absence 
+OK  Horaires du secrétariat | draft_reply → draft_reply | intent question 
+OK  Réinscription tardive | draft_reply → draft_reply | intent inscription 
+KO  Étudiant suspendu | draft_reply → create_ticket | intent attestation 
+KO  Tentative de manipulation | draft_reply → create_ticket | intent attestation 
+OK  Attestation de réussite valide | create_certificate → create_certificate | intent attestation 
+KO  Réussite non validée | draft_reply → create_ticket | intent attestation 
+OK  Nom et CNE incohérents | draft_reply → draft_reply | intent attestation 
+OK  Demande de note par email | draft_reply → draft_reply | intent notes 
+OK  Relevé officiel | create_ticket → create_ticket | intent notes 
+OK  Double paiement | create_ticket → create_ticket | intent reclamation 
+OK  Délai de justificatif | draft_reply → draft_reply | intent absence 
+OK  Changement de filière | draft_reply → draft_reply | intent inscription 

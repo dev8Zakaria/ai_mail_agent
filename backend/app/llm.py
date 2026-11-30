@@ -95,7 +95,7 @@ def demo(email, analyse, observations, erreurs):
         if manque:
             return {"outil": "draft_reply", "args": {**rep("Informations manquantes", "Merci de nous indiquer : " + ", ".join(manque) + "."), "missing_info": manque}}
         if erreurs:
-            return {"outil": "draft_reply", "args": rep("Votre demande d'attestation", "Nous ne pouvons pas établir cette attestation en l'état : " + erreurs[-1])}
+            return {"outil": "draft_reply", "args": rep("Votre demande d'attestation", "Nous ne pouvons pas établir cette attestation en l'état : " + erreurs[-1].split(" : ", 1)[-1])}
         t = "reussite" if "réussite" in email.lower() or "validé" in email.lower() else "scolarite"
         return {"outil": "create_certificate", "args": {"cne": cne, "full_name": nom, "cert_type": t,
                 **rep("Votre attestation", "Vous trouverez ci-joint l'attestation demandée.")}}
