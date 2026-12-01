@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import { useQuery } from '@tanstack/react-query'
 import { ChartColumn, GraduationCap, History, MailOpen, Moon, Sun, Ticket } from 'lucide-react'
 import { NavLink, Route, Routes, useLocation } from 'react-router-dom'
@@ -9,12 +9,15 @@ import {
   Sidebar, SidebarContent, SidebarFooter, SidebarGroup, SidebarGroupContent, SidebarHeader, SidebarInset,
   SidebarMenu, SidebarMenuButton, SidebarMenuItem, SidebarProvider, SidebarTrigger,
 } from '@/components/ui/sidebar'
+import { Skeleton } from '@/components/ui/skeleton'
 import { get, type Sante } from '@/lib/api'
 import { FOURNISSEURS } from '@/lib/libelles'
-import Evaluation from '@/pages/Evaluation'
 import Historique from '@/pages/Historique'
 import Tickets from '@/pages/Tickets'
 import Traitement from '@/pages/Traitement'
+
+// Chargée à la demande : Recharts est volumineux.
+const Evaluation = lazy(() => import('@/pages/Evaluation'))
 
 const PAGES = [
   { url: '/', titre: 'Traitement', icone: MailOpen }, { url: '/tickets', titre: 'Tickets', icone: Ticket },
@@ -61,16 +64,16 @@ export default function App() {
           <h1 className="font-medium">{PAGES.find((p) => p.url === pathname)?.titre}</h1>
           <Button className="ml-auto" variant="ghost" size="icon" aria-label="Changer de thème" onClick={() => setSombre(!sombre)}>{sombre ? <Sun /> : <Moon />}</Button>
         </header>
-        <main className="space-y-4 p-4 md:p-6">
+        <div className="space-y-4 p-4 md:p-6">
           {s.isError && <Alert variant="destructive"><AlertTitle>Serveur Python injoignable</AlertTitle><AlertDescription>Démarrez le backend sur le port 8000.</AlertDescription></Alert>}
           {s.data?.demo && <Alert><AlertTitle>Mode démo</AlertTitle><AlertDescription>Aucune clé API : les décisions de l’agent sont simulées par des règles. L’analyse NLP est réelle.</AlertDescription></Alert>}
           <Routes>
             <Route path="/" element={<Traitement />} />
             <Route path="/tickets" element={<Tickets />} />
             <Route path="/historique" element={<Historique />} />
-            <Route path="/evaluation" element={<Evaluation />} />
+            <Route path="/evaluation" element={<Suspense fallback={<Skeleton className="h-96" />}><Evaluation /></Suspense>} />
           </Routes>
-        </main>
+        </div>
       </SidebarInset>
     </SidebarProvider>
   )

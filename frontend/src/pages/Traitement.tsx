@@ -79,7 +79,7 @@ export default function Traitement() {
             <div><Inbox className="mx-auto mb-3 size-8 opacity-50" />L’analyse, les étapes et la proposition de l’agent apparaîtront ici.</div>
           </div>
         )}
-        {vue?.statut === 'attente' && vue.proposition && <PropositionCard p={vue.proposition} runId={vue.run_id} onDone={maj} />}
+        {vue?.statut === 'attente' && vue.proposition && <PropositionCard key={vue.run_id} p={vue.proposition} runId={vue.run_id} onDone={maj} />}
         {vue?.resultat && <ResultatCard r={vue.resultat} />}
       </div>
     </div>

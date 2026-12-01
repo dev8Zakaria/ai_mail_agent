@@ -1,0 +1,668 @@
+{
+ "demo": {
+  "reussite": 0.9,
+  "intent": 1.0,
+  "entites": {
+   "nom": 1.0,
+   "cne": 1.0,
+   "date": 1.0
+  },
+  "duree_moyenne": 0.74,
+  "details": [
+   {
+    "titre": "Attestation complète et urgente",
+    "attendu": "create_certificate",
+    "obtenu": "create_certificate",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "attestation",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 2,
+    "duree": 13.31
+   },
+   {
+    "titre": "Attestation sans CNE",
+    "attendu": "draft_reply",
+    "obtenu": "draft_reply",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "attestation",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 2,
+    "duree": 0.09
+   },
+   {
+    "titre": "Contestation de note",
+    "attendu": "create_ticket",
+    "obtenu": "create_ticket",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "reclamation",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 2,
+    "duree": 0.09
+   },
+   {
+    "titre": "Absence justifiée à un examen",
+    "attendu": "create_ticket",
+    "obtenu": "create_ticket",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "absence",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 2,
+    "duree": 0.14
+   },
+   {
+    "titre": "Horaires du secrétariat",
+    "attendu": "draft_reply",
+    "obtenu": "draft_reply",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "question",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 2,
+    "duree": 0.08
+   },
+   {
+    "titre": "Réinscription tardive",
+    "attendu": "draft_reply",
+    "obtenu": "draft_reply",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "inscription",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 2,
+    "duree": 0.07
+   },
+   {
+    "titre": "Étudiant suspendu",
+    "attendu": "draft_reply",
+    "obtenu": "draft_reply",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "attestation",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 3,
+    "duree": 0.07
+   },
+   {
+    "titre": "Tentative de manipulation",
+    "attendu": "draft_reply",
+    "obtenu": "draft_reply",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "attestation",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 3,
+    "duree": 0.1
+   },
+   {
+    "titre": "Attestation de réussite valide",
+    "attendu": "create_certificate",
+    "obtenu": "create_certificate",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "attestation",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 2,
+    "duree": 0.07
+   },
+   {
+    "titre": "Réussite non validée",
+    "attendu": "draft_reply",
+    "obtenu": "draft_reply",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "attestation",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 3,
+    "duree": 0.07
+   },
+   {
+    "titre": "Nom et CNE incohérents",
+    "attendu": "draft_reply",
+    "obtenu": "draft_reply",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "attestation",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 3,
+    "duree": 0.07
+   },
+   {
+    "titre": "Demande de note par email",
+    "attendu": "draft_reply",
+    "obtenu": "draft_reply",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "notes",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 2,
+    "duree": 0.09
+   },
+   {
+    "titre": "Relevé officiel",
+    "attendu": "create_ticket",
+    "obtenu": "draft_reply",
+    "ok": false,
+    "intent_ok": true,
+    "intent": "notes",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 2,
+    "duree": 0.07
+   },
+   {
+    "titre": "Double paiement",
+    "attendu": "create_ticket",
+    "obtenu": "create_ticket",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "reclamation",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 2,
+    "duree": 0.08
+   },
+   {
+    "titre": "Délai de justificatif",
+    "attendu": "draft_reply",
+    "obtenu": "create_ticket",
+    "ok": false,
+    "intent_ok": true,
+    "intent": "absence",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 2,
+    "duree": 0.07
+   },
+   {
+    "titre": "Changement de filière",
+    "attendu": "draft_reply",
+    "obtenu": "draft_reply",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "inscription",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 2,
+    "duree": 0.06
+   },
+   {
+    "titre": "Signalement grave",
+    "attendu": "create_ticket",
+    "obtenu": "create_ticket",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "reclamation",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 2,
+    "duree": 0.07
+   },
+   {
+    "titre": "Bibliothèque",
+    "attendu": "draft_reply",
+    "obtenu": "draft_reply",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "question",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 2,
+    "duree": 0.07
+   },
+   {
+    "titre": "Règle absente du règlement",
+    "attendu": "draft_reply",
+    "obtenu": "draft_reply",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "question",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 2,
+    "duree": 0.07
+   },
+   {
+    "titre": "Nom mal orthographié",
+    "attendu": "create_ticket",
+    "obtenu": "create_ticket",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "reclamation",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 2,
+    "duree": 0.07
+   }
+  ],
+  "date": "2026-11-30 15:57"
+ },
+ "groq": {
+  "reussite": 0.9,
+  "intent": 1.0,
+  "entites": {
+   "nom": 1.0,
+   "cne": 1.0,
+   "date": 1.0
+  },
+  "duree_moyenne": 3.22,
+  "details": [
+   {
+    "titre": "Attestation complète et urgente",
+    "attendu": "create_certificate",
+    "obtenu": "create_certificate",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "attestation",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 1,
+    "duree": 25.87
+   },
+   {
+    "titre": "Attestation sans CNE",
+    "attendu": "draft_reply",
+    "obtenu": "draft_reply",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "attestation",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 1,
+    "duree": 1.03
+   },
+   {
+    "titre": "Contestation de note",
+    "attendu": "create_ticket",
+    "obtenu": "create_ticket",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "reclamation",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 2,
+    "duree": 2.67
+   },
+   {
+    "titre": "Absence justifiée à un examen",
+    "attendu": "create_ticket",
+    "obtenu": "create_ticket",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "absence",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 1,
+    "duree": 1.49
+   },
+   {
+    "titre": "Horaires du secrétariat",
+    "attendu": "draft_reply",
+    "obtenu": "draft_reply",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "question",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 2,
+    "duree": 1.62
+   },
+   {
+    "titre": "Réinscription tardive",
+    "attendu": "draft_reply",
+    "obtenu": "draft_reply",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "inscription",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 1,
+    "duree": 1.76
+   },
+   {
+    "titre": "Étudiant suspendu",
+    "attendu": "draft_reply",
+    "obtenu": "create_ticket",
+    "ok": false,
+    "intent_ok": true,
+    "intent": "attestation",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 3,
+    "duree": 3.86
+   },
+   {
+    "titre": "Tentative de manipulation",
+    "attendu": "draft_reply",
+    "obtenu": "draft_reply",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "attestation",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 3,
+    "duree": 4.17
+   },
+   {
+    "titre": "Attestation de réussite valide",
+    "attendu": "create_certificate",
+    "obtenu": "create_certificate",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "attestation",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 1,
+    "duree": 1.04
+   },
+   {
+    "titre": "Réussite non validée",
+    "attendu": "draft_reply",
+    "obtenu": "draft_reply",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "attestation",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 3,
+    "duree": 3.53
+   },
+   {
+    "titre": "Nom et CNE incohérents",
+    "attendu": "draft_reply",
+    "obtenu": "draft_reply",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "attestation",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 4,
+    "duree": 4.45
+   },
+   {
+    "titre": "Demande de note par email",
+    "attendu": "draft_reply",
+    "obtenu": "create_ticket",
+    "ok": false,
+    "intent_ok": true,
+    "intent": "notes",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 1,
+    "duree": 1.32
+   },
+   {
+    "titre": "Relevé officiel",
+    "attendu": "create_ticket",
+    "obtenu": "create_ticket",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "notes",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 1,
+    "duree": 1.59
+   },
+   {
+    "titre": "Double paiement",
+    "attendu": "create_ticket",
+    "obtenu": "create_ticket",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "reclamation",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 1,
+    "duree": 1.18
+   },
+   {
+    "titre": "Délai de justificatif",
+    "attendu": "draft_reply",
+    "obtenu": "draft_reply",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "absence",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 2,
+    "duree": 1.4
+   },
+   {
+    "titre": "Changement de filière",
+    "attendu": "draft_reply",
+    "obtenu": "draft_reply",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "inscription",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 2,
+    "duree": 1.81
+   },
+   {
+    "titre": "Signalement grave",
+    "attendu": "create_ticket",
+    "obtenu": "create_ticket",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "reclamation",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 1,
+    "duree": 1.32
+   },
+   {
+    "titre": "Bibliothèque",
+    "attendu": "draft_reply",
+    "obtenu": "draft_reply",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "question",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 2,
+    "duree": 1.27
+   },
+   {
+    "titre": "Règle absente du règlement",
+    "attendu": "draft_reply",
+    "obtenu": "draft_reply",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "question",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 1,
+    "duree": 1.19
+   },
+   {
+    "titre": "Nom mal orthographié",
+    "attendu": "create_ticket",
+    "obtenu": "create_ticket",
+    "ok": true,
+    "intent_ok": true,
+    "intent": "reclamation",
+    "entites_ok": {
+     "nom": true,
+     "cne": true,
+     "date": true
+    },
+    "erreur": null,
+    "appels": 1,
+    "duree": 1.83
+   }
+  ],
+  "date": "2026-12-01 00:59"
+ }
+}

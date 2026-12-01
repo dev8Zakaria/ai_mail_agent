@@ -23,11 +23,11 @@ function Detail({ id, retour }: { id: string; retour: () => void }) {
       <div className="grid items-start gap-4 lg:grid-cols-2">
         <div className="min-w-0 space-y-4">
           <Card><CardHeader><CardTitle>{id}</CardTitle></CardHeader><CardContent><EmailSurligne texte={q.data.email} analyse={v.analyse ?? null} /></CardContent></Card>
-          {v.analyse && <AnalyseCard a={v.analyse} runId={id} corrige={q.data.intent_corrige} />}
+          {v.analyse && <AnalyseCard key={id} a={v.analyse} runId={id} corrige={q.data.intent_corrige} />}
         </div>
         <div className="min-w-0 space-y-4">
           <Etapes etapes={v.etapes ?? []} />
-          {q.data.statut === 'attente' && v.proposition && <PropositionCard p={v.proposition} runId={id} onDone={() => qc.invalidateQueries()} />}
+          {q.data.statut === 'attente' && v.proposition && <PropositionCard key={id} p={v.proposition} runId={id} onDone={() => qc.invalidateQueries()} />}
           {v.resultat && <ResultatCard r={v.resultat} />}
         </div>
       </div>
@@ -45,7 +45,7 @@ export default function Historique() {
     onSuccess: (r) => { toast.success(`Modèle réentraîné avec ${r.nb_corrections} correction(s) : macro-F1 ${pct(r.modeles[r.modele_retenu].macro_f1)}`); qc.invalidateQueries() },
     onError: (e) => toast.error(e.message),
   })
-  if (sel) return <Detail id={sel} retour={() => setSel(null)} />
+  if (sel) return <Detail key={sel} id={sel} retour={() => setSel(null)} />
   return (
     <Card>
       <CardHeader>

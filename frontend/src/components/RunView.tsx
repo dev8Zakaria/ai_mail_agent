@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { useMutation, useQueryClient } from '@tanstack/react-query'
 import { AlertTriangle, Bot, Check, CircleX, Download, FileSearch, Loader2, Pencil, ScanText, ShieldCheck, ShieldX, X } from 'lucide-react'
 import { toast } from 'sonner'
@@ -42,7 +42,6 @@ export function BadgeUrgence({ niveau }: { niveau: string }) {
 export function AnalyseCard({ a, runId, corrige }: { a: Analyse; runId?: string; corrige?: string | null }) {
   const qc = useQueryClient()
   const [choix, setChoix] = useState(corrige ?? a.intent)
-  useEffect(() => setChoix(corrige ?? a.intent), [corrige, a.intent, runId])
   const m = useMutation({
     mutationFn: (intent: string) => envoyer(`/runs/${runId}/intention`, { intent }),
     onSuccess: () => { toast.success('Intention enregistrée. Elle servira au prochain réentraînement.'); qc.invalidateQueries() },
@@ -142,7 +141,6 @@ export function PropositionCard({ p, runId, onDone }: { p: Proposition; runId: s
   const qc = useQueryClient()
   const [edition, setEdition] = useState(false)
   const [args, setArgs] = useState<Args>(p.args)
-  useEffect(() => { setArgs(p.args); setEdition(false) }, [p, runId])
   const m = useMutation({
     mutationFn: (decision: 'approuver' | 'rejeter') => {
       const propres = Object.fromEntries(Object.entries(args).map(([k, v]) => [k, Array.isArray(v) ? v.map((s) => s.trim()).filter(Boolean) : v]))
