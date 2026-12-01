@@ -1,4 +1,4 @@
-"""Choix de l'outil par un LLM : Gemini, puis Groq en secours. Sans clé : mode démo explicite.
+"""Choix de l'outil par un LLM : Groq, puis Gemini en secours. Sans clé : mode démo explicite.
 
 Chaque appel est sans état (email + analyse + observations), ce qui permet de changer de
 fournisseur en cours de traitement sans convertir l'historique d'appels d'outils.
@@ -51,7 +51,7 @@ def _client(nom):
 
 
 def fournisseurs():
-    f = [n for n, k in (("gemini", config.GOOGLE_API_KEY), ("groq", config.GROQ_API_KEY)) if k]
+    f = [n for n, k in (("groq", config.GROQ_API_KEY), ("gemini", config.GOOGLE_API_KEY)) if k]
     return f or ["demo"]
 
 

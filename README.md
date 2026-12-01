@@ -12,7 +12,7 @@ Rapport : [PDF](rapport/Rapport_Agent_Scolarite.pdf) · [Word](rapport/Rapport_A
 React + shadcn/ui ── HTTP / SSE ── FastAPI
                                      ├─ NLP local : spaCy, scikit-learn, embeddings
                                      ├─ Agent LangGraph : analyser → décider → chercher → approuver → exécuter
-                                     ├─ LLM : Gemini, puis Groq en secours
+                                     ├─ LLM : Groq, puis Gemini en secours
                                      └─ SQLite + attestations PDF
 ```
 

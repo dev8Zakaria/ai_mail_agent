@@ -122,20 +122,26 @@ def test_correction_et_reentrainement(client):
 
 
 # --- LLM ---
-def test_repli_groq_si_gemini_echoue(client, monkeypatch):
-    monkeypatch.setattr(llm, "fournisseurs", lambda: ["gemini", "groq"])
+def test_ordre_des_fournisseurs(monkeypatch):
+    monkeypatch.setattr(config, "GROQ_API_KEY", "x")
+    monkeypatch.setattr(config, "GOOGLE_API_KEY", "y")
+    assert llm.fournisseurs() == ["groq", "gemini"]
+
+
+def test_repli_gemini_si_groq_echoue(client, monkeypatch):
+    monkeypatch.setattr(llm, "fournisseurs", lambda: ["groq", "gemini"])
 
     def faux(nom, message, outils):
-        if nom == "gemini":
-            raise RuntimeError("429 RESOURCE_EXHAUSTED")
+        if nom == "groq":
+            raise RuntimeError("429 rate_limit_exceeded")
         return {"outil": "draft_reply", "args": REP}
     monkeypatch.setattr(llm, "_appeler", faux)
     v, _ = lancer(client, "Quels sont les horaires ?")
-    assert v["proposition"]["fournisseur"] == "groq" and any(e["type"] == "alerte" for e in v["etapes"])
+    assert v["proposition"]["fournisseur"] == "gemini" and any(e["type"] == "alerte" for e in v["etapes"])
 
 
 def test_tous_llm_en_panne(client, monkeypatch):
-    monkeypatch.setattr(llm, "fournisseurs", lambda: ["gemini", "groq"])
+    monkeypatch.setattr(llm, "fournisseurs", lambda: ["groq", "gemini"])
     monkeypatch.setattr(llm, "_appeler", lambda *a: (_ for _ in ()).throw(RuntimeError("panne")))
     v, _ = lancer(client, "Quels sont les horaires ?")
     assert v["statut"] == "erreur" and v["proposition"] is None
