@@ -75,6 +75,9 @@ def test_rien_avant_approbation_puis_pdf(client):
     assert f["statut"] == "termine"
     pdf = client.get(f"/api/attestations/{f['resultat']['attestation']}")
     assert pdf.content[:4] == b"%PDF"
+    a = next(x for x in client.get("/api/attestations").json() if x["id"] == f["resultat"]["attestation"])
+    assert a["nom"] == "Sara Alami" and a["run_id"] == v["run_id"]
+    assert len(client.get("/api/etudiants").json()) == 8
     from pypdf import PdfReader
     import io
     txt = PdfReader(io.BytesIO(pdf.content)).pages[0].extract_text()

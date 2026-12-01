@@ -28,7 +28,7 @@ function Detail({ id, retour }: { id: string; retour: () => void }) {
         <div className="min-w-0 space-y-4">
           <Etapes etapes={v.etapes ?? []} />
           {q.data.statut === 'attente' && v.proposition && <PropositionCard key={id} p={v.proposition} runId={id} onDone={() => qc.invalidateQueries()} />}
-          {v.resultat && <ResultatCard r={v.resultat} />}
+          {v.resultat && <ResultatCard r={v.resultat} intent={v.analyse?.intent} />}
         </div>
       </div>
     </div>

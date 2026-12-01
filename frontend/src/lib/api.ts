@@ -17,6 +17,8 @@ export type Vue = {
 export type RunResume = { id: string; cree: string; extrait: string; statut: string; intent: string | null; intent_corrige: string | null }
 export type RunDetail = { id: string; email: string; statut: string; intent: string | null; intent_corrige: string | null; data: Vue }
 export type Ticket = { id: string; run_id: string; cree: string; categorie: string; priorite: string; titre: string; description: string; statut: string }
+export type Attestation = { id: string; run_id: string; cree: string; cne: string; type: string; nom: string | null; filiere: string | null; niveau: string | null }
+export type Etudiant = { cne: string; nom: string; filiere: string; niveau: string; statut: string; valide: number }
 export type Sante = { fournisseurs: string[]; demo: boolean; modeles: Record<string, string>; embeddings: boolean }
 export type Modele = {
   accuracy: number; macro_f1: number; confusion: number[][]

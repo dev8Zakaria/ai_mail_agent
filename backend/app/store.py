@@ -117,6 +117,18 @@ def creer_attestation(aid, run_id, cne, type_, fichier):
         c.execute("INSERT INTO attestations VALUES(?,?,?,?,?,?)", (aid, run_id, _now(), cne, type_, fichier))
 
 
+def attestations():
+    with db() as c:
+        return [dict(r) for r in c.execute(
+            "SELECT a.id,a.run_id,a.cree,a.cne,a.type,e.nom,e.filiere,e.niveau FROM attestations a "
+            "LEFT JOIN etudiants e ON e.cne=a.cne ORDER BY a.cree DESC, a.rowid DESC")]
+
+
+def etudiants():
+    with db() as c:
+        return [dict(r) for r in c.execute("SELECT * FROM etudiants ORDER BY cne")]
+
+
 def attestation(aid):
     with db() as c:
         r = c.execute("SELECT * FROM attestations WHERE id=?", (aid,)).fetchone()

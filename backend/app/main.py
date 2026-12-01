@@ -168,12 +168,23 @@ def maj_ticket(tid: str, body: StatutTicket):
     return {"ok": True}
 
 
+@app.get("/api/attestations")
+def attestations():
+    return store.attestations()
+
+
+@app.get("/api/etudiants")
+def etudiants():
+    return store.etudiants()
+
+
 @app.get("/api/attestations/{aid}")
 def attestation(aid: str):
     a = store.attestation(aid)
     if not a:
         raise HTTPException(404, "Attestation introuvable.")
-    return FileResponse(config.STORAGE / "attestations" / a["fichier"], media_type="application/pdf", filename=f"{aid}.pdf")
+    return FileResponse(config.STORAGE / "attestations" / a["fichier"], media_type="application/pdf",
+                        filename=f"{aid}.pdf", content_disposition_type="inline")
 
 
 @app.get("/api/evaluation")

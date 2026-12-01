@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useMutation, useQueryClient } from '@tanstack/react-query'
-import { AlertTriangle, Bot, Check, CircleX, Download, FileSearch, Loader2, Pencil, ScanText, ShieldCheck, ShieldX, X } from 'lucide-react'
+import { AlertTriangle, Bot, Check, CircleX, Download, Eye, FileSearch, Loader2, Pencil, ScanText, ShieldCheck, ShieldX, X } from 'lucide-react'
+import { Link } from 'react-router-dom'
 import { toast } from 'sonner'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
@@ -169,7 +170,16 @@ export function PropositionCard({ p, runId, onDone }: { p: Proposition; runId: s
   )
 }
 
-export function ResultatCard({ r }: { r: Resultat }) {
+export function LiensPdf({ id }: { id: string }) {
+  return (
+    <div className="flex flex-wrap gap-2">
+      <Button asChild size="sm"><a href={`/api/attestations/${id}`} target="_blank" rel="noreferrer"><Eye /> Voir le PDF</a></Button>
+      <Button asChild size="sm" variant="outline"><a href={`/api/attestations/${id}`} download={`${id}.pdf`}><Download /> Télécharger</a></Button>
+    </div>
+  )
+}
+
+export function ResultatCard({ r, intent }: { r: Resultat; intent?: string }) {
   return (
     <Card>
       <CardHeader>
@@ -178,7 +188,13 @@ export function ResultatCard({ r }: { r: Resultat }) {
       </CardHeader>
       <CardContent className="space-y-3">
         {r.ticket && <p className="text-sm">Ticket créé : <Badge variant="outline">{r.ticket}</Badge></p>}
-        {r.attestation && <Button asChild variant="outline"><a href={`/api/attestations/${r.attestation}`}><Download /> Télécharger {r.attestation}.pdf</a></Button>}
+        {r.attestation && <LiensPdf id={r.attestation} />}
+        {intent === 'attestation' && !r.attestation && (
+          <p className="rounded-lg border border-amber-500/40 bg-amber-500/10 p-3 text-sm">
+            <strong>Aucune attestation n’a été créée.</strong> Il faut un nom complet et un CNE dans l’email, correspondant à un étudiant inscrit.{' '}
+            <Link className="underline" to="/attestations">Voir les conditions et préparer une demande</Link>
+          </p>
+        )}
         <div className="rounded-lg border bg-muted/40 p-3 text-sm">
           <p className="mb-2 font-medium">{r.reponse.objet}</p>
           <p className="break-words whitespace-pre-wrap">{r.reponse.corps}</p>

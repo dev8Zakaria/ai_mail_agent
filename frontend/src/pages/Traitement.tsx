@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { FileUp, Inbox, Loader2, RotateCcw, Send } from 'lucide-react'
+import { useLocation } from 'react-router-dom'
 import { toast } from 'sonner'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
@@ -13,7 +14,7 @@ const MAX = 8000
 
 export default function Traitement() {
   const qc = useQueryClient()
-  const [email, setEmail] = useState('')
+  const [email, setEmail] = useState<string>(useLocation().state?.email ?? '')
   const [envoye, setEnvoye] = useState<string | null>(null)
   const [actif, setActif] = useState(false)
   const [analyse, setAnalyse] = useState<Analyse | null>(null)
@@ -80,7 +81,7 @@ export default function Traitement() {
           </div>
         )}
         {vue?.statut === 'attente' && vue.proposition && <PropositionCard key={vue.run_id} p={vue.proposition} runId={vue.run_id} onDone={maj} />}
-        {vue?.resultat && <ResultatCard r={vue.resultat} />}
+        {vue?.resultat && <ResultatCard r={vue.resultat} intent={analyse?.intent} />}
       </div>
     </div>
   )

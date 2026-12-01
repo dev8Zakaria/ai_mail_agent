@@ -1,6 +1,6 @@
 import { lazy, Suspense, useEffect, useState } from 'react'
 import { useQuery } from '@tanstack/react-query'
-import { ChartColumn, GraduationCap, History, MailOpen, Moon, Sun, Ticket } from 'lucide-react'
+import { ChartColumn, FileText, GraduationCap, History, MailOpen, Moon, Sun, Ticket } from 'lucide-react'
 import { NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
 import { Badge } from '@/components/ui/badge'
@@ -12,6 +12,7 @@ import {
 import { Skeleton } from '@/components/ui/skeleton'
 import { get, type Sante } from '@/lib/api'
 import { FOURNISSEURS } from '@/lib/libelles'
+import Attestations from '@/pages/Attestations'
 import Historique from '@/pages/Historique'
 import Tickets from '@/pages/Tickets'
 import Traitement from '@/pages/Traitement'
@@ -20,7 +21,7 @@ import Traitement from '@/pages/Traitement'
 const Evaluation = lazy(() => import('@/pages/Evaluation'))
 
 const PAGES = [
-  { url: '/', titre: 'Traitement', icone: MailOpen }, { url: '/tickets', titre: 'Tickets', icone: Ticket },
+  { url: '/', titre: 'Traitement', icone: MailOpen }, { url: '/attestations', titre: 'Attestations', icone: FileText }, { url: '/tickets', titre: 'Tickets', icone: Ticket },
   { url: '/historique', titre: 'Historique', icone: History }, { url: '/evaluation', titre: 'Évaluation', icone: ChartColumn },
 ]
 
@@ -69,6 +70,7 @@ export default function App() {
           {s.data?.demo && <Alert><AlertTitle>Mode démo</AlertTitle><AlertDescription>Aucune clé API : les décisions de l’agent sont simulées par des règles. L’analyse NLP est réelle.</AlertDescription></Alert>}
           <Routes>
             <Route path="/" element={<Traitement />} />
+            <Route path="/attestations" element={<Attestations />} />
             <Route path="/tickets" element={<Tickets />} />
             <Route path="/historique" element={<Historique />} />
             <Route path="/evaluation" element={<Suspense fallback={<Skeleton className="h-96" />}><Evaluation /></Suspense>} />
